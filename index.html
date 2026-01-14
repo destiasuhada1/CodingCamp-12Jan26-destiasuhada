@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sketch Wise</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/Logo.png" type="image/png" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+<header>
+  <div class="logo">
+    <img src="assets/Logo.png" alt="Sketch Wise Logo" />
+  </div>
+
+  <button class="menu-toggle" id="menuToggle">
+    ☰
+  </button>
+
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#profile">Our Profile</a>
+    <a href="#message">Message Us</a>
+  </nav>
+</header>
+
+
+  <!-- HOME -->
+<section id="home" class="banner">
+  <div class="banner-image">
+    <img src="assets/Home.png" alt="Home Illustration">
+  </div>
+
+  <div class="banner-text">
+    <h1>
+      Hi <span id="userName">Guest</span>, <br />
+      Welcome to Our Website
+    </h1>
+    <p>Empowering Beginners in UI/UX Design.</p>
+  </div>
+</section>
+
+
+
+  <!-- PROFILE -->
+<section id="profile" class="profile">
+
+  <div class="profile-title">
+    <h2>Our Profile</h2>
+  </div>
+
+  <div class="profile-grid">
+
+  <div class="profile-left">
+    <button class="nav-btn" id="prevBtn">‹</button>
+    <img id="companyImage" src="assets/Prof-Perusahaan.png" alt="Company Image">
+    <button class="nav-btn" id="nextBtn">›</button>
+  </div>
+
+  <div class="profile-right">
+
+    <div class="profile-box">
+      <h3>About the Company</h3>
+      <p>
+        Sketchwise is a self-learning platform designed to help beginners understand the fundamentals of User Interface (UI) and User Experience (UX) in a fun and accessible way, without requiring a technical background. It offers structured learning materials, hands-on practice using popular tools like Figma and Canva, and interactive content such as videos, visuals, and quizzes to enhance understanding.
+      </p>
+    </div>
+
+    <div class="profile-box">
+      <h3>Vision</h3>
+      <p>To empower beginners to become confident UI/UX designers through accessible and practical digital learning.</p>
+    </div>
+
+    <div class="profile-box">
+      <h3>Mission</h3>
+      <ul>
+        <li>Provide beginner-friendly UI/UX learning materials without requiring a technical background</li>
+        <li>Deliver structured learning from basic concepts to hands-on practice</li>
+        <li>Utilize popular design tools to build real-world skills</li>
+        <li>Enhance learning through interactive content such as videos, visuals, and quizzes</li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- MESSAGE US -->
+<section id="message" class="message">
+
+  <div class="message-title">
+    <h2>Message Us</h2>
+  </div>
+
+  <div class="message-grid">
+
+    <form id="messageForm" class="message-form">
+
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label>Phone Number</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" required />
+
+      <label>Date of Birth</label>
+      <input type="date" id="dob" required />
+
+      <label>Gender</label>
+      <div class="gender-group">
+        <label><input type="radio" name="gender" value="Male" required /> Male</label>
+        <label><input type="radio" name="gender" value="Female" /> Female</label>
+      </div>
+
+      <label>Message</label>
+      <textarea id="msg" placeholder="Write your message..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="resultBox" class="result-box">
+      <p>No message submitted yet.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<footer class="footer">
+  <p>Made with ❤️ by Destia Suhada for Coding Camp SE RevoU · 12 January 2026</p>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
